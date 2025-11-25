@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-18T12:42:57 IST" name="Default suite" finished-at="2025-11-18T12:43:03 IST" duration-ms="6530">
+    <groups>
+    </groups>
+    <test started-at="2025-11-18T12:42:57 IST" name="Default test" finished-at="2025-11-18T12:43:03 IST" duration-ms="6530">
+      <class name="Shopper.ShopperProfile">
+        <test-method signature="register_as_shopper()[pri:0, instance:Shopper.ShopperProfile@49139829]" started-at="2025-11-18T12:42:57 IST" name="register_as_shopper" finished-at="2025-11-18T12:43:00 IST" duration-ms="3145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register_as_shopper -->
+        <test-method signature="Shopper_login()[pri:1, instance:Shopper.ShopperProfile@49139829]" started-at="2025-11-18T12:43:00 IST" name="Shopper_login" finished-at="2025-11-18T12:43:01 IST" duration-ms="1156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Shopper_login -->
+        <test-method signature="Find_Shopper_data_by_shopperId()[pri:2, instance:Shopper.ShopperProfile@49139829]" started-at="2025-11-18T12:43:01 IST" name="Find_Shopper_data_by_shopperId" finished-at="2025-11-18T12:43:02 IST" duration-ms="1104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Find_Shopper_data_by_shopperId -->
+        <test-method signature="Update_the_shopper_Details()[pri:3, instance:Shopper.ShopperProfile@49139829]" started-at="2025-11-18T12:43:02 IST" name="Update_the_shopper_Details" finished-at="2025-11-18T12:43:03 IST" duration-ms="1092" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Update_the_shopper_Details -->
+      </class> <!-- Shopper.ShopperProfile -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
